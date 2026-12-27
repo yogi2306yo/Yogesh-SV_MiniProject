@@ -1,0 +1,18 @@
+# Nmap 7.991 scan initiated Sun Dec 27 00:31:57 2026 as: /usr/lib/nmap/nmap --privileged --script smb-os-discovery -p 445 -oN smb_os.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.013s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:AE:4D:39 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-os-discovery: 
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: metasploitable
+|   NetBIOS computer name: 
+|   Domain name: localdomain
+|   FQDN: metasploitable.localdomain
+|_  System time: 2026-12-26T14:01:56-05:00
+
+# Nmap done at Sun Dec 27 00:31:58 2026 -- 1 IP address (1 host up) scanned in 1.27 seconds

@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Sun Dec 27 12:59:02 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 1524 -oN port1524.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0046s latency).
+
+PORT     STATE SERVICE   VERSION
+1524/tcp open  bindshell Metasploitable root shell
+MAC Address: 08:00:27:AE:4D:39 (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 27 12:59:03 2026 -- 1 IP address (1 host up) scanned in 1.90 seconds
